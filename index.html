@@ -33,34 +33,16 @@ footer{margin:14px 2px 0}dialog{padding:28px;max-height:92dvh}dialog[open]{anima
 @media(max-width:960px){main{max-width:780px}section{grid-template-columns:1fr;gap:12px}#mobile{display:flex;justify-content:space-between;font:600 14px var(--mono);margin:0 2px 10px;color:var(--acid)}#tools button{font-size:13px}header{height:auto;padding:14px 0;flex-wrap:wrap;gap:10px;margin:0 0 10px}#mark{width:36px;height:36px}h1{font-size:27px}#tools{gap:5px}article,aside{padding:12px}aside{display:grid;grid-template-columns:1fr 1fr;align-items:center}aside>*{grid-column:1/-1}#wallet{grid-column:1/-1}#modes #level{width:auto;font-size:12px}footer{flex-wrap:wrap}}
 @media(max-width:620px){#tools{width:100%;justify-content:space-between}#tools button{padding:8px 4px;flex:auto;font-size:12px}#tools button:before{margin-right:3px;width:13px;height:13px}#title56{display:none}article{padding:9px}#modes{display:grid;grid-template-columns:.8fr 1.2fr 1.2fr 1.2fr;gap:4px;margin-bottom:9px}#modes button{font-size:12px;padding:10px 1px;white-space:nowrap}#modes #level{display:none}#legend{gap:11px;margin:9px 0}#legend span{font-size:12px}#legend span:before{font-size:9px}.controls button,#grab{height:47px;font-size:16px}kbd{display:none}#status{font-size:13px;margin:9px 0 0}#notice{font-size:12px}#mobile{font-size:13px}footer span:first-child{display:none}dialog{padding:20px}#pop strong{font-size:26px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-</style><style>
-#ops{display:flex;align-items:stretch;gap:12px;margin:0 0 7px}
-#clock{flex:none;min-width:92px;display:flex;align-items:baseline;justify-content:center;gap:4px;padding:3px 12px;border:1px solid var(--line);border-radius:8px;background:#0f191f;color:var(--acid)}
-#clock b{font:800 28px/1.15 var(--mono);font-variant-numeric:tabular-nums}#clock span{font-size:13px;color:#c6d8dc}
-#gripName{flex:none;writing-mode:vertical-rl;font-size:13px;line-height:1;letter-spacing:2px;align-self:center;color:#c6d8dc}
-#grips{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-#grips div{display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid var(--line);border-bottom:3px solid var(--g);border-radius:7px;background:#0f191f;color:var(--g);font-size:14px;font-weight:700;white-space:nowrap}
-#grips div span{font:600 13px var(--mono);color:#c6d8dc}
-#grips .s{--g:#d6fc52}#grips .m{--g:#ffcf63}#grips .w{--g:#ff8087}
-#grips .now{background:#26363d;border-color:var(--g);box-shadow:0 0 0 1px var(--g)}#grips .used{opacity:.35}
-#clockBar{height:4px;border-radius:4px;background:#0c1519;overflow:hidden;margin:0 0 9px}#clockBar div{height:100%;background:var(--acid);transform-origin:left}
-.soon #clock{color:#ffcf63;border-color:#ffcf63}.soon #clockBar div{background:#ffcf63}
-.last #clock{color:#ff8087;border-color:#ff6871;background:#3a1a22}.last #clockBar div{background:#ff6871}.last #machine{box-shadow:0 0 0 2px #ff6871,0 0 26px #ff486055}
-.controls #bank{flex:1.7;padding:6px;font-size:17px;white-space:nowrap}.controls #bank:not(:disabled){background:#62e6d6;color:#08201f;border:0;box-shadow:inset 0 -4px #0002}
-.controls button{white-space:nowrap}@media(max-width:1300px){.controls:has(#fire:not([hidden])) kbd{display:none}.controls:has(#fire:not([hidden])) button{padding-inline:6px}}#bank kbd{border-color:#08201f80;padding:1px 5px;margin-right:6px}@media(max-width:1090px){.controls #bank{font-size:15px}#bank kbd{margin-right:4px}}
-.controls #bank.go{animation:go .7s ease-in-out infinite alternate}@keyframes go{to{box-shadow:inset 0 -4px #0002,0 0 0 5px #62e6d666}}
-@media(max-width:620px){#ops{gap:5px}#gripName{font-size:12px;letter-spacing:0}#clock{min-width:62px;padding:2px 6px}#clock b{font-size:24px}#grips{gap:4px}#grips div{flex-direction:column;gap:0;font-size:13px;line-height:1.25;padding:3px 0}#grips div span{font-size:12px}.controls{flex-wrap:wrap}.controls #bank{flex:1 0 100%;height:47px;font-size:16px}}
-@media(prefers-reduced-motion:reduce){.controls #bank.go{box-shadow:inset 0 -4px #0002,0 0 0 4px #62e6d666}}
 </style><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2060%2060%22%3E%3Cpath%20fill%3D%22%23d6fc52%22%20d%3D%22M11%2025A11%2011%200%201%201%2025%2013L35%2013A11%2011%200%201%201%2049%2025L54%2038%2035%2054H25L6%2038Z%22%2F%3E%3Cpath%20fill%3D%22%23101a20%22%20d%3D%22M10%2027L25%2029%2030%2033%2035%2029%2050%2027%2044%2039%2035%2039%2030%2036%2025%2039%2016%2039ZM25%2044H35L30%2049Z%22%2F%3E%3Cpath%20stroke%3D%22%23d6fc52%22%20stroke-width%3D%223%22%20d%3D%22M16%2032L23%2034M37%2034L44%2032%22%2F%3E%3C%2Fsvg%3E"><main><header><div class=row><div id=mark><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><path fill="#d6fc52" d="M11 25A11 11 0 1 1 25 13L35 13A11 11 0 1 1 49 25L54 38 35 54H25L6 38Z"/><path fill="#101a20" d="M10 27L25 29 30 33 35 29 50 27 44 39 35 39 30 36 25 39 16 39ZM25 44H35L30 49Z"/><path stroke="#d6fc52" stroke-width="3" d="M16 32L23 34M37 34L44 32"/></svg></div><h1>鼠鼠<em>抓红机</em></h1><small>DEPOT 07<br>LOOT ARCADE</small></div><div id=tools><b id=title56></b><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203H18V9A6%206%200%200%201%206%209ZM6%205H2Q2%2012%207%2012M18%205H22Q22%2012%2017%2012M12%2015V21M7%2021H17%22%2F%3E%3C%2Fsvg%3E)" id=ach>成就 0/7</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%207L12%203%2021%207V18L12%2022%203%2018ZM3%207L12%2011%2021%207M12%2011V22M7%205L16%209%22%2F%3E%3C%2Fsvg%3E)" id=vault>仓库 0/14</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2017V6L20%203V15M8%2017A3%203%200%201%201%202%2017A3%203%200%201%201%208%2017M20%2015A3%203%200%201%201%2014%2015A3%203%200%201%201%2020%2015%22%2F%3E%3C%2Fsvg%3E)" id=music>音乐 · 开</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%209H7L13%204V20L7%2015H3ZM16%209Q19%2012%2016%2015M19%206Q24%2012%2019%2018%22%2F%3E%3C%2Fsvg%3E)" id=sound>音效 · 开</button></div></header>
-<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密</button><button id=m2>绝密</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniCount></span></div><div id=ops><div id=clock role=timer aria-label=剩余时间><b id=clockText>60</b><span>秒</span></div><b id=gripName>抓力</b><div id=grips aria-label=五爪抓力></div></div><div id=clockBar><div></div></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-label=向右><kbd>D</kbd>右移</button><button id=fire hidden>发射 G</button><button class=primary id=grab>下爪</button><button id=bank disabled>撤离</button></div><p id=status aria-live=polite>点击物资上方定位，按空格下爪。抓到的物资自动送往左侧。</p></article>
-<aside><div id=wallet><div class=row><b>钱包余额</b><b id=fee></b></div><strong id=balance>0</strong><small id=walletnote></small></div><div class=row><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206H21M3%2018H21M8%203V9M16%2015V21M3%2012H21M12%209V15%22%2F%3E%3C%2Fsvg%3E)" id=tune></button></div><div class=row><b id=roundName>待撤离价值</b><small id=unitName>哈夫币</small></div><strong id=score>0</strong><div class=row><small id=netName>本局净收益</small><b id=net></b></div><div class=row><small id=bestName>最高带出</small><b id=best>0</b></div><hr><div class=row><b>剩余抓取</b><span id=count>5 / 5</span></div><div id=coins></div><div id=focus>正在装货…</div><div id=help56></div><div id=earned hidden></div><div id=hint></div><hr><div class=row><b>待撤离物资</b><small id=qty>00 ITEMS</small></div><div id=log>试试瞄准红色藏品。<br>背包和保险箱里还有惊喜。</div></aside></section>
-<footer><span>A / D 或 ← / → 移动　·　空格下爪　·　Q 撤离　·　支持触屏</span><span>原创练习作品 · 仅虚拟积分</span></footer></main>
-<dialog id=awards><div class=row><h2>成就手册</h2><button id=closeAwards>返回游戏</button></div><p id=achInfo></p><div id=achList></div><p>每项奖励自动发放一次。免费强化剂在改装台选用，开局后消耗。巅峰赛不计成就。</p><p>前五局容错加成为 30%、20%、15%、10%、10%，仅普通与机密生效。普通场余额低于 <span id=aidText></span>分别增加 25%、15%、10%，与新手加成取高。保底按机台分别累计。</p></dialog><dialog id=mods><div class=row><h2>钩爪改装台</h2><button id=closeMods>完成</button></div>
+<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密 · 18万</button><button id=m2>绝密 · 68万</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniCount></span></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-label=向右><kbd>D</kbd>右移</button><button id=fire hidden>发射 G</button><button class=primary id=grab>下爪</button></div><p id=status aria-live=polite>点击物资上方定位，按空格下爪。抓到的物资自动送往左侧。</p></article>
+<aside><div id=wallet><div class=row><b>钱包余额</b><b id=fee></b></div><strong id=balance>0</strong><small id=walletnote></small></div><div class=row><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206H21M3%2018H21M8%203V9M16%2015V21M3%2012H21M12%209V15%22%2F%3E%3C%2Fsvg%3E)" id=tune></button></div><div class=row><b id=roundName>本局带出</b><small id=unitName>哈夫币</small></div><strong id=score>0</strong><div class=row><small id=netName>本局净收益</small><b id=net></b></div><div class=row><small id=bestName>最高带出</small><b id=best>0</b></div><hr><div class=row><b>剩余抓取</b><span id=count>5 / 5</span></div><div id=coins></div><div id=focus>正在装货…</div><div id=help56></div><div id=earned hidden></div><div id=hint></div><hr><div class=row><b>带出清单</b><small id=qty>00 ITEMS</small></div><div id=log>试试瞄准红色藏品。<br>背包和保险箱里还有惊喜。</div><button id=bank disabled>提前撤离</button></aside></section>
+<footer><span>A / D 或 ← / → 移动　·　空格下爪　·　支持触屏</span><span>原创练习作品 · 仅虚拟积分</span></footer></main>
+<dialog id=awards><div class=row><h2>成就手册</h2><button id=closeAwards>返回游戏</button></div><p id=achInfo></p><div id=achList></div><p>每项奖励自动发放一次。免费强化剂在改装台选用，开局后消耗。巅峰赛不计成就。</p><p>前五局容错加成为 30%、20%、15%、10%、10%，仅普通与机密生效。普通场余额低于 5 万、10 万、18 万分别增加 25%、15%、10%，与新手加成取高。保底按机台分别累计。</p></dialog><dialog id=mods><div class=row><h2>钩爪改装台</h2><button id=closeMods>完成</button></div>
 <p id=credit></p>
 <div class=kit><div><b>钩爪强化剂 · 单局</b><p>下爪加速 60%，提高抓取容错。开局扣费，换场取消，可叠加配件。</p></div><button id=boost></button></div>
 <div class=kit><div><b>榴弹炮 · 单局 1 发</b><p>100 万哈夫币。按 G 炸开下方物资，不消耗抓取次数。首次下爪或发射时扣费，未使用不结转。</p></div><button id=launcher></button></div><h3>永久配件　/　单槽</h3>
 <div class=kit><div><b>防滑爪垫</b><p>增加抓取容错，适合清理小件。</p></div><button id=part0></button></div>
-<div class=kit><div><b>高速绞盘</b><p>下爪、起吊、平移全程提速，每爪省约 1.3 秒，一局多抢出 6 秒左右。</p></div><button id=part1></button></div>
+<div class=kit><div><b>高速绞盘</b><p>下爪加速 40%，起吊加速 25%。</p></div><button id=part1></button></div>
 <div class=kit><div><b>重载夹臂</b><p>6 格、9 格额外滑落率降至 10%、20%。</p></div><button id=part2></button></div>
 <p>购入即扣款并装上，可免费换装。余额须预留门票和单局道具费用。巅峰赛统一使用标准爪。</p></dialog><dialog id=store><div class=row><h2>收藏仓库</h2><button id=back>返回游戏</button></div><p id=total></p><div id=meter><div></div></div><div id=shelves></div><p id=saveInfo></p></dialog><dialog id=pop><small id=tag></small><img hidden id=art alt=""><h2 id=nameplate></h2><p id=detail></p><button class=primary id=next>继续</button></dialog>
 <script>
@@ -91,11 +73,11 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)bgm.pause()
 bgm.onplaying=musicText;
 function wake(){playMusic();try{ac??=new AudioContext();ac.resume()}catch{}}
 for(let wall of [[535,562,750,36],[158,365,20,390],[898,310,26,610],[2,310,24,610],[76,641,180,30]])Composite.add(world,Bodies.rectangle(...wall,{isStatic:true}))
-const ROUND_SECONDS=60,tickets=[0,600000,1500000,0],names=['普通','机密','绝密','纵横巅峰赛'],walletKey='claw.wallet04';
+const tickets=[0,180000,680000,0],names=['普通','机密','绝密','纵横巅峰赛'],walletKey='claw.wallet04';
 let cash=0,paid=false,roundSeeds=[];
 try{let v=Number(localStorage.getItem(walletKey));if(Number.isSafeInteger(v)&&v>=0)cash=v}catch{}
 const badges=[
-['初出茅庐','首次抓到物资',20000],['第一桶金','首次完成撤离',50000],['摸金鼠鼠','首次搜索背包',30000],['金光闪闪','首次带出金色物资',50000],['出红了！','首次带出红色物资',100000],['百万富翁','钱包达到 100 万','强化剂 × 1'],['鼠鼠毕业','首次带出非洲之心','专属称号']];
+['初出茅庐','首次抓到物资',20000],['第一桶金','首次完成撤离',50000],['摸金鼠鼠','首次搜索背包',30000],['金光闪闪','首次获得金色物资',50000],['出红了！','首次获得红色物资',100000],['百万富翁','钱包达到 100 万','强化剂 × 1'],['鼠鼠毕业','首次抓到非洲之心','专属称号']];
 const progressKey='claw.progress56';
 let progress={runs:0,miss:[0,0],won:[],coupon:false},roundWins=[],bonus=0,couponUsed=false,protectedGrab=false,delivered=false;
 try{let p=JSON.parse(localStorage.getItem(progressKey));if(p&&Array.isArray(p.won)&&Array.isArray(p.miss))progress=p}catch{}
@@ -120,8 +102,7 @@ $('title56').textContent=progress.won.includes(6)?'鼠鼠毕业':'';
 $('ach').onclick=()=>{dir=0;showAwards();$('awards').showModal()};
 $('closeAwards').onclick=()=>$('awards').close();
 function beginner(){return mode<2?([30,20,15,10,10][progress.runs]||0):0}
-const aidSteps=[.25,.5,1].map(k=>tickets[1]*k);
-function aid(){return mode===0?(cash<aidSteps[0]?25:cash<aidSteps[1]?15:cash<aidSteps[2]?10:0):0}
+function aid(){return mode===0?(cash<50000?25:cash<100000?15:cash<180000?10:0):0}
 function guard(){return mode<2&&progress.miss[mode]>=mode+1}
 function helpText(){
 let ui=$('help56');ui.hidden=mode>=2;
@@ -143,32 +124,6 @@ if(!delivered){
 const quips=['差一点！再往中心靠一靠。','鼠鼠别急，瞄准最上面那件。','爪子和物资擦肩而过。'];
 $('status').textContent=guard()?(protectedGrab?'没碰到物资，保底仍在。':'空爪保护已激活，下一次夹到就稳了！'):quips[Math.floor(Math.random()*quips.length)]
 }}
-// Loot only counts after the player extracts. The clock starts with the first drop or shot,
-// is counted in simulation steps, and stands still while any dialog is open.
-let ticks=0,fleeing=false,fleeWait=0;
-const timeLeft=()=>ROUND_SECONDS*60-ticks;
-const wan=n=>n<10000?fmt(n):(n/10000).toFixed(1).replace('.0','')+'万';
-function showClock(){
-const sec=Math.ceil(timeLeft()/60),run=paid&&phase!=='end',el=$('clockText');
-if(el.textContent!==String(sec))el.textContent=sec;
-$('clockBar').firstElementChild.style.transform='scaleX('+Math.max(0,timeLeft()/ROUND_SECONDS/60).toFixed(4)+')';
-const state=run&&sec<=10?'last':run&&sec<=20?'soon':'';
-const box=$('ops').parentElement;if(box.className!==state)box.className=state;
-$('bank').classList.toggle('go',run&&!fleeing&&loot.length>0&&(sec<=20||!remaining));
-}
-function clockStep(){
-if(!paid||phase==='end'||fleeing)return false;
-ticks++;
-const left=timeLeft();
-if(left<=0){finish(false);return true}
-if(left===20*60)$('status').textContent=!loot.length?'还剩 20 秒！':remaining?'还剩 20 秒，再抓一爪还是撤离？':'还剩 20 秒，快点「撤离」！';
-if(left<=600&&left%60===0)tone(left<=300?1040:780,.08);
-return false}
-const inChute=()=>stock.some(b=>b!==held&&b.position.x<155);
-function settle(){
-if(!paid||phase==='end'||fleeing||$('pop').open)return;
-if(!inChute())return finish(true);
-fleeing=true;fleeWait=0;dir=0;$('status').textContent='撤离中，等最后一件落袋…';update()}
 function introSafe(){
 let safe=stock.find(b=>b.item===4);
 let heart=stock.find(b=>b.item===5);
@@ -181,18 +136,18 @@ x=dest=Math.max(186,Math.min(862,safe.position.x))
 function saveCash(delta){cash+=delta;try{localStorage.setItem(walletKey,String(cash))}catch{persistent=false}}
 function money(){
 setup();let practice=mode===3;
-$('roundName').textContent=phase==='end'?(practice?'本局得分':'本局带出'):(practice?'待撤离得分':'待撤离价值');$('unitName').textContent=practice?'积分':'哈夫币';
-$('netName').textContent=practice?'今日最佳':phase==='end'?'本局净收益':'撤离后净赚';$('bestName').textContent=practice?'历史最佳':'最高带出';
+$('roundName').textContent=practice?'本局得分':'本局带出';$('unitName').textContent=practice?'积分':'哈夫币';
+$('netName').textContent=practice?'今日最佳':'本局净收益';$('bestName').textContent=practice?'历史最佳':'最高带出';
 let price=cost(),net=score+bonus-(paid?price:0),short=price-cash;
 $('balance').textContent=fmt(cash);
 $('fee').textContent=price?(paid?'已扣 ':(boost||launcher)?'开局合计 ':'门票 ')+fmt(price):'免费';
 $('net').textContent=practice?fmt(dailyBest):(net>0?'+':'')+fmt(net);$('net').style.color=net<0?'#ff8c8c':lime;
-$('grab').disabled=phase!=='ready'||!remaining||fleeing||(!paid&&short>0);
+$('grab').disabled=phase!=='ready'||!remaining||(!paid&&short>0);
 $('grab').textContent=!paid&&short>0?'余额不足':!paid&&price?'购票下爪':'下爪';
 if(!paid&&short>0)$('status').textContent='还差 '+fmt(short)+' 哈夫币，可先去普通场免费积累。';
-$('walletnote').textContent=practice?'仅计分 · 撤离才算数':persistent?'下爪或发射时扣费 · 撤离成功才入账':'存档受限 · 余额仅当前页面有效';
+$('walletnote').textContent=practice?'仅计分 · 不折现 · 不入库':persistent?'下爪或发射时扣费 · 物资自动折现并收藏':'存档受限 · 余额仅当前页面有效';
 }
-const parts=[['防滑爪垫',800000,'提高抓取容错，适合清理小件。'],['高速绞盘',650000,'下爪、起吊、平移全程提速，每爪省约 1.3 秒。'],['重载夹臂',1200000,'6 格、9 格额外滑落率降至 10%、20%。']];
+const parts=[['防滑爪垫',800000,'提高抓取容错，适合清理小件。'],['高速绞盘',650000,'下爪速度提高 40%，回收速度提高 25%。'],['重载夹臂',1200000,'6 格、9 格额外滑落率降至 10%、20%。']];
 let owned=[false,false,false],slot=-1,boost=false,peak=0,history5=[],heavyMiss=false;
 try{
 let gear=JSON.parse(localStorage.getItem('claw.mods5'));
@@ -209,7 +164,7 @@ if(cost())saveCash(-cost());
 if(boost&&progress.coupon){couponUsed=true;progress.coupon=false;syncProgress()}
 paid=true;return true}
 function launch(){
-if(fleeing||!launcher||spent||mode===3||phase!=='ready'||!remaining||$('pop').open||$('store').open||($('mods').open||$('awards').open)||!enterRound())return;
+if(!launcher||spent||mode===3||phase!=='ready'||!remaining||$('pop').open||$('store').open||($('mods').open||$('awards').open)||!enterRound())return;
 wake();spent=true;dir=0;lastPrize='';phase='aimShot';shot={x:dest,y:143,tick:0,impact:480};
 tone(390,.15);$('status').textContent='榴弹已发射 · 本次不消耗抓取次数';update()}
 $('fire').onclick=launch;
@@ -255,7 +210,7 @@ if(phase==='scatter'&&shot.tick<32){
 g.save();g.globalAlpha=1-shot.tick/32;
 let r=shot.tick*5+10;dot('#ff752a66',shot.x,shot.impact,r);g.strokeStyle='#ffda70';g.lineWidth=5;g.stroke();dot('#fff1a8',shot.x,shot.impact,r*.44);g.restore()}}
 const cost=()=>tickets[mode]+(mode===3?0:(boost&&!(paid?couponUsed:progress.coupon)?500000:0)+(launcher?1000000:0));
-function risk(id){return id===12?(activePart(2)?.10:0.28):id===13?(activePart(2)?.20:0.45):0}
+function risk(id){return id===12?(activePart(2)?.10:.22):id===13?(activePart(2)?.20:.38):0}
 function setup(){
 $('fire').hidden=!launcher||mode===3;
 $('fire').disabled=spent||phase!=='ready'||!remaining;
@@ -264,7 +219,7 @@ $('fire').textContent=spent?'已用完':paid?'发射 G':'开局发射 G';
 $('level').textContent=mode===3?'标准爪 · 今日最佳 '+fmt(dailyBest):(slot<0?'标准爪':parts[slot][0])+(boost?' + 强化':'')+(launcher&&!spent?' + 榴弹 ×1':'');
 $('tune').disabled=mode===3||paid||phase!=='ready';
 $('tune').textContent=mode===3?'巅峰赛 · 标准爪':paid?'本局改装已锁定':'赛前改装';
-$('hint').textContent=['苹果和电容下藏着底层红物资。看上方五格抓力，把强爪留给值钱的，弱爪拿来清杂物。','小金、小红增加，抓力低于普通场。强爪留给值钱的。','非洲之心和保底大红随机分布在中间两层，保险箱可出红。大件更难夹：6 格抓力打 7 折、9 格打 6 折，额外滑落率 6 格 '+Math.round(risk(12)*100)+'%，9 格 '+Math.round(risk(13)*100)+'%。','绝密布局，中间两层随机埋藏大红和非洲之心。无海洋之泪，保险箱不出红。只计分，最近五局：'+(history5.map(fmt).join(' / ')||'暂无记录')+'。'][mode]+(mode===3?'':' 背包有 1% 机会开出海洋之泪。');
+$('hint').textContent=['苹果和电容下藏着底层红物资，首爪更稳。','小金、小红增加，抓力低于普通场。','非洲之心和保底大红随机分布在中间两层，保险箱可出红。额外滑落率：6 格 '+Math.round(risk(12)*100)+'%，9 格 '+Math.round(risk(13)*100)+'%。','绝密布局，中间两层随机埋藏大红和非洲之心。无海洋之泪，保险箱不出红。只计分，最近五局：'+(history5.map(fmt).join(' / ')||'暂无记录')+'。'][mode]+(mode===3?'':' 背包有 1% 机会开出海洋之泪。');
 }
 function shop(){
 $('launcher').textContent=launcher?'取消榴弹炮':'选用 100 万';
@@ -289,12 +244,12 @@ slot=slot===i?-1:i;
 try{localStorage.setItem('claw.mods5',JSON.stringify({owned,slot}))}catch{persistent=false}
 update();shop()
 };
-function peakEnd(ok,carried){
+function peakEnd(){
 let high=score>peak;peak=Math.max(peak,score);dailyBest=Math.max(dailyBest,score);
 history5=[score,...history5].slice(0,5);
 try{localStorage.setItem('claw.day.'+day,String(dailyBest));localStorage.setItem('claw.peak5',String(peak));localStorage.setItem('claw.runs5',JSON.stringify(history5))}catch{persistent=false}
 phase='end';update();
-modal(ok?'纵横巅峰赛  /  练习结算':'TIME OUT  /  超时',!ok?'撤离失败':high?'刷新个人纪录':'练习完成',(ok||!carried?'':'没来得及撤离，丢了 '+fmt(carried)+' 分<br>')+'本局得分<br><strong>'+fmt(score)+'</strong><br>今日最佳 '+fmt(dailyBest)+'<br>历史最佳 '+fmt(peak)+'<br>本局不折现、不入库。','再练一局',fresh)}
+modal('纵横巅峰赛  /  练习结算',high?'刷新个人纪录':'练习完成','本局得分<br><strong>'+fmt(score)+'</strong><br>今日最佳 '+fmt(dailyBest)+'<br>历史最佳 '+fmt(peak)+'<br>本局不折现、不入库。','再练一局',fresh)}
 function rollBox(safe,r=Math.random(),pick=Math.random()){
 const m=mode===3?2:mode;
 if(safe){
@@ -360,46 +315,20 @@ for(let i=0;i<125;i++)Engine.update(eng,1000/60)
 }
 }
 function spawn(id,X,Y){let [, , ,w,h]=catalog[id],b=Bodies.rectangle(X,Y,w,h,{chamfer:{radius:7},friction:.72,restitution:.09,angle:(random()-.5)*.38});Object.assign(b,{item:id,w,h});if((id===5&&mode<2)||(id===6&&mode===0)){Body.setAngle(b,0);Body.setStatic(b,true)}if(mode>=2&&precious(id))Body.setAngle(b,0);b.initialY=Y;stock.push(b);Composite.add(world,b)}
-function fresh(){ticks=0;fleeing=false;bonus=0;roundWins=[];couponUsed=protectedGrab=delivered=false;launcher=spent=false;shot=null;boost=false;paid=false;heavyMiss=false;settings();rollRound();for(let b of stock)Composite.remove(world,b);stock=[];loot=[];score=0;remaining=5;x=dest=472;y=120;phase='ready';held=null;shut=0;dir=0;burst=[];lastPrize='';
+function fresh(){bonus=0;roundWins=[];couponUsed=protectedGrab=delivered=false;launcher=spent=false;shot=null;boost=false;paid=false;heavyMiss=false;settings();rollRound();for(let b of stock)Composite.remove(world,b);stock=[];loot=[];score=0;remaining=5;x=dest=472;y=120;phase='ready';held=null;shut=0;dir=0;burst=[];lastPrize='';
 loadBay();
 if(mode===0&&!progress.runs)introSafe();
-$('status').textContent=mode===0&&!progress.runs?'已帮你对准保险箱，按空格或点下爪试试！'+ROUND_SECONDS+' 秒内记得撤离。':'第一爪开始倒计时 '+ROUND_SECONDS+' 秒，归零前不撤离，东西全丢。';update()}
+$('status').textContent=mode===0&&!progress.runs?'已帮你对准保险箱，按空格或点击下爪试试！':'抓力每次会变化，尽量对准物资中心。开局前可切换机台。';update()}
 const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 let glow=-200;
 function update(){
 $('miniMoney').textContent=mode===3?'得分 '+fmt(score):'余额 '+fmt(cash);
 $('miniCount').textContent='剩余 '+remaining+' / 5 爪';
 showAwards();helpText();summary();money();if(phase==='ready')difficulty();
-for(let i=0;i<4;i++){let el=$('m'+i);el.disabled=paid||phase!=='ready'||remaining!==5;el.className=mode===i?'chosen':''}$('score').textContent=fmt(score);$('best').textContent=fmt(mode===3?peak:best);$('count').textContent=remaining+' / 5';$('coins').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i<remaining?'on':'')+'"></i>').join('');$('qty').textContent='0'+loot.length+' ITEMS';$('log').innerHTML=loot.length?loot.map(([n,v,c])=>'<div class=row><b style="color:'+c+'">'+n+'</b><span>'+fmt(v)+'</span></div>').join(''):'瞄准红色藏品赚取高分。<br>背包和保险箱里还有惊喜。';$('bank').disabled=!paid||phase==='end'||fleeing;$('bank').textContent=fleeing?'撤离中…':loot.length&&phase!=='end'?'撤离 · '+(mode===3?'计分 ':'带走 ')+wan(score):'撤离';if(!fleeing&&phase!=='end')$('bank').insertAdjacentHTML('afterbegin','<kbd>Q</kbd>');showClock()}
+for(let i=0;i<4;i++){let el=$('m'+i);el.disabled=paid||phase!=='ready'||remaining!==5;el.className=mode===i?'chosen':''}$('score').textContent=fmt(score);$('best').textContent=fmt(mode===3?peak:best);$('count').textContent=remaining+' / 5';$('coins').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i<remaining?'on':'')+'"></i>').join('');$('qty').textContent='0'+loot.length+' ITEMS';$('log').innerHTML=loot.length?loot.map(([n,v,c])=>'<div class=row><b style="color:'+c+'">'+n+'</b><span>'+fmt(v)+'</span></div>').join(''):'瞄准红色藏品赚取高分。<br>背包和保险箱里还有惊喜。';$('bank').disabled=phase!=='ready'||remaining===5;$('bank').textContent=remaining?(mode===3?'结束练习':'提前撤离'):'结算'}
 function modal(tag,title,desc,btn,cb){clearArt();$('tag').textContent=tag;$('nameplate').textContent=title;$('detail').innerHTML=desc;$('next').textContent=btn;$('next').onclick=()=>{$('pop').close();cb()};$('pop').showModal()}
 $('pop').oncancel=e=>e.preventDefault();
-function finish(ok){
-if(phase==='end')return;
-const spentSec=Math.min(ROUND_SECONDS,Math.ceil(ticks/60)),carried=score,count=loot.length;
-if(held)drop();
-fleeing=false;dir=0;shot=null;roundSeeds[mode]=null;
-if(!ok)score=0;
-if(mode===3)return peakEnd(ok,carried);
-progress.runs++;phase='end';
-const added=[];
-if(ok){
-for(let [,v,,id] of loot){if(!inv[id])added.push(catalog[id][0]);inv[id]++;saveCash(v)}
-try{localStorage.setItem(vaultKey,JSON.stringify(inv))}catch{persistent=false}
-if(count)unlock(1);
-if(loot.some(l=>ranks[l[3]]==='金色'))unlock(3);
-if(loot.some(l=>ranks[l[3]]==='红色'))unlock(4);
-if(loot.some(l=>l[3]===5))unlock(6);
-if(cash>=1000000)unlock(5)}
-syncProgress();
-const high=score>best;best=Math.max(best,score);try{localStorage.claw07=best}catch{}
-update();
-const topLoot=loot.slice().sort((a,b)=>b[1]-a[1])[0];
-const bill='门票 '+fmt(tickets[mode])+(boost?(couponUsed?'<br>强化剂 · 免费兑换':'<br>强化剂 500,000'):'')+(launcher?'<br>榴弹炮 1,000,000':'')+(roundWins.length?'<br>新成就 · '+roundWins.map(i=>badges[i][0]).join(' / '):'')+(bonus?'<br>奖励 +'+fmt(bonus):'')+'<br>净收益 <strong>'+fmt(score+bonus-cost())+'</strong><br>钱包余额 '+fmt(cash);
-if(!ok){
-tone(196,.5);
-modal('TIME OUT  /  超时','撤离失败',(count?'时间到，没来得及撤离。<br>丢了 '+count+' 件物资，价值 '+fmt(carried)+'<br>最可惜的 · '+topLoot[0]:'时间到，什么也没抓到。')+'<br>'+bill,'再来一局',fresh);
-$('pop').style.setProperty('--glow','#ff6871');return}
-modal(high?'NEW RECORD  /  新纪录':'DEPOT 07  /  结算',score+bonus<cost()?'本局亏损':score>=1200000?'满载而归':score?'安全撤离':'空手而归','抓取 '+(5-remaining)+' 次，用时 '+spentSec+' 秒<br>带出 '+count+' 件，价值 '+fmt(score)+'<br>'+bill+(added.length?'<br>图鉴新增 · '+added.join(' / '):'')+(added.length&&summary()===14?'<br>恭喜集齐全部藏品！':'')+'<br>'+(count?'最值钱的战利品 · '+topLoot[0]:'试试对准最上层物资的中心。'),'再来一局',fresh)}
+function settle(){if(phase!=='ready')return;roundSeeds[mode]=null;if(mode===3)return peakEnd();progress.runs++;unlock(1);syncProgress();phase='end';let high=score>best;best=Math.max(best,score);try{localStorage.claw07=best}catch{}update();modal(high?'NEW RECORD  /  新纪录':'DEPOT 07  /  结算',score+bonus<cost()?'本局亏损':score>=1200000?'满载而归':score?'安全撤离':'空手而归','抓取 '+(5-remaining)+' 次，带出 '+loot.length+' 件物资<br>带出 '+fmt(score)+'　门票 '+fmt(tickets[mode])+(boost?(couponUsed?'<br>强化剂 · 免费兑换':'<br>强化剂 500,000'):'')+(launcher?'<br>榴弹炮 1,000,000':'')+(roundWins.length?'<br>新成就 · '+roundWins.map(i=>badges[i][0]).join(' / '):'')+(bonus?'<br>奖励 +'+fmt(bonus):'')+'<br>净收益 <strong>'+fmt(score+bonus-cost())+'</strong><br>钱包余额 '+fmt(cash)+'<br>'+(score?('最值钱的战利品 · '+loot.slice().sort((a,b)=>b[1]-a[1])[0][0]):'试试对准最上层物资的中心。'),'再来一局',fresh)}
 const ranks=['蓝色','紫色','金色','容器','容器','红色','红色','绿色','白色','紫色','金色','红色','红色','红色','红色','红色'];
 const collection=[14,13,12,15,5,6,11,2,10,1,9,0,7,8],vaultKey='mouse.depot07.v2';
 let inv=Array(catalog.length).fill(0),persistent=true;
@@ -420,17 +349,11 @@ function settings(){
 let d=new Date();day=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();seed=mode===3?day:(roundSeeds[mode]??=Math.floor(Math.random()*4294967296));dailyBest=0;
 try{dailyBest=+localStorage.getItem('claw.day.'+day)||0}catch{}
 }
-// widths[] is the grip of each of the five claws in percent; .5 (100%) is the widest tolerance.
-function gripLimit(k){
-const now=k===Math.min(4,5-remaining);
-return Math.min(.5,widths[k]/200*(1+Math.max(beginner(),aid())/100+(now&&mode===1&&progress.miss[1]===1?.30:0))+(activePart(0)?.055:0)+(boost?.10:0))}
-function difficulty(){limit=gripLimit(Math.min(4,5-remaining));showGrips()}
-function showGrips(){
-const cur=5-remaining;
-$('grips').innerHTML=widths.map((_,k)=>{
-const pct=Math.round(gripLimit(k)*200),sure=k===cur&&guard();
-const cls=(sure||pct>=65?'s':pct>=40?'m':'w')+(k===cur?' now':k<cur?' used':'');
-return '<div class="'+cls+'" title="第 '+(k+1)+' 爪抓力，越低越要对准中心">'+(sure?'保底':(pct>=65?'强':pct>=40?'中':'弱')+'<span>'+pct+'%</span>')+'</div>'}).join('')}
+function difficulty(){
+let k=Math.min(4,5-remaining);
+limit=Math.min(.5,widths[k]/200*(1+Math.max(beginner(),aid())/100+(mode===1&&progress.miss[1]===1?.30:0))+(activePart(0)?.055:0)+(boost?.10:0));
+
+}
 for(let i=0;i<4;i++)$('m'+i).onclick=()=>{if(!paid&&phase==='ready'&&remaining===5&&mode!==i){mode=i;fresh()}};
 const textures={},regions={3:[19,36,340,352],4:[9,0,127,144],0:[24,14,300,313],1:[20,22,302,285],2:[15,10,149,316],6:[6,7,660,324],7:[92,0,137,335],8:[22,0,286,331],9:[15,3,307,330],10:[20,10,303,317],11:[77,39,371,444],12:[40,10,445,318],15:[60,51,253,277]};
 for(const [i,url] of Object.entries({"3":"loot-0.png","4":"loot-1.png","0":"loot-2.png","1":"loot-3.png","2":"loot-4.png","5":"loot-5.png","6":"loot-6.png","7":"loot-7.png","8":"loot-8.png","9":"loot-9.png","10":"loot-10.png","11":"loot-11.png","12":"loot-12.png","13":"loot-13.png","14":"loot-14.png","15":"loot-15.png"})){
@@ -450,7 +373,7 @@ $('total').textContent='已收集 '+n+' / 14 种　·　共 '+inv.reduce((a,b)=>
 $('shelves').innerHTML=collection.map(i=>{
 let [name,value,color]=catalog[i];
 return '<div class="card '+(inv[i]?'':'lock')+'" style="--c:'+color+'"><small>'+ranks[i]+' · '+(inv[i]?'× '+inv[i]:'未获得')+'</small><img src="'+icon(i)+'" alt=""><b>'+name+'</b><span>'+fmt(value)+'</span></div>'}).join('');
-$('saveInfo').textContent=(n===14?'全图鉴达成！ ':'')+(persistent?'撤离成功的物资存入当前浏览器。':'当前浏览器无法持久保存，关闭页面后收藏会丢失。')+' 仅绝密保险箱有机会开出红色物资。绝密和巅峰赛中间两层会随机放置非洲之心，以及一件装甲车电池（6 格）或复苏呼吸机（9 格）。普通、机密、绝密背包有 1% 概率开出海洋之泪。巅峰赛只计分。背包和保险箱开启后只收藏里面的物资，撤离失败不入库。';
+$('saveInfo').textContent=(n===14?'全图鉴达成！ ':'')+(persistent?'物资自动存入当前浏览器。':'当前浏览器无法持久保存，关闭页面后收藏会丢失。')+' 仅绝密保险箱有机会开出红色物资。绝密和巅峰赛中间两层会随机放置非洲之心，以及一件装甲车电池（6 格）或复苏呼吸机（9 格）。普通、机密、绝密背包有 1% 概率开出海洋之泪。巅峰赛只计分。背包和保险箱开启后只收藏里面的物资。';
 $('store').showModal()}
 $('vault').onclick=gallery;$('back').onclick=()=>$('store').close();
 function clearArt(){$('pop').className='';$('pop').style.removeProperty('--glow');$('art').hidden=true;$('art').style.display='none'}
@@ -469,12 +392,12 @@ if(found===4)unpack(4);else prize(found,true)},760)}
 function prize(id,box=false){
 if(id===3||id===4)return unpack(id);
 let [n,v,c]=catalog[id],red=ranks[id]==='红色',isNew=!inv[id];
-isNew=mode!==3&&isNew&&!loot.some(l=>l[3]===id);
-glow=t;loot.unshift([n,v,c,id]);if(motion)$('score').animate([{color:c,transform:'translateY(-4px)'},{transform:'translateY(0)'}],{duration:580});score+=v;lastPrize=n+'  +'+fmt(v);tone(940,.25);update();
+if(mode!==3){saveCash(v);if(ranks[id]==='金色')unlock(3);if(red)unlock(4);if(id===5)unlock(6);if(cash>=1000000)unlock(5);inv[id]++;try{localStorage.setItem(vaultKey,JSON.stringify(inv))}catch{persistent=false}}else isNew=false
+glow=t;loot.unshift([n,v,c]);if(motion)for(let id of ['score','balance'])$(id).animate([{color:c,transform:'translateY(-4px)'},{transform:'translateY(0)'}],{duration:580});score+=v;lastPrize=n+'  +'+fmt(v);tone(940,.25);update();
 for(let j=0;j<50;j++)burst.push([83,438,Math.random()*8-4,-Math.random()*12,c,65]);
 if(red){setTimeout(()=>tone(1250,.22),115);setTimeout(()=>tone(1750,.35),235)}
 if(box||red||isNew){
-modal((red?'出大红了！':ranks[id]+'物资')+(isNew?'　/　新藏品':''),n,'<strong style="color:'+c+'">+'+fmt(v)+'</strong><br>'+(mode===3?'练习积分 · 撤离才计分':'撤离成功才入库'),remaining&&!fleeing?'继续抓取':'继续',()=>{});art(id,red?'crimson':'found')}
+modal((red?'出大红了！':ranks[id]+'物资')+(isNew?'　/　首次收藏':''),n,'<strong style="color:'+c+'">+'+fmt(v)+'</strong><br>'+(mode===3?'练习积分 · 不入库':'已入库 · 累计 '+inv[id]+' 件')+(summary()===14&&isNew?'<br>恭喜集齐全部藏品！':''),remaining?'继续抓取':'查看结算',()=>{});art(id,red?'crimson':'found')}
 }
 function target(){let best=null,top=Infinity;const assist=mode===0&&(remaining===5||remaining===4&&!["ready","end"].includes(phase));for(let b of stock){if(b.position.x<170)continue;let d=Math.abs(x-b.position.x),z=b.bounds.min.y;if(d<b.w*.5+(assist?7:3)&&z<top){top=z;best=b}}
 if(best&&((mode>=2&&precious(best.item))||(mode===0&&best.item===5))){
@@ -482,21 +405,20 @@ let center=best.position.x;
 for(let b of stock)if(b.bounds.min.y<top-8&&Math.abs(center-b.position.x)<b.w*.5+2)return null
 }
 return best}
-function grab(){wake();if(phase!=='ready'||!remaining||fleeing||$('pop').open||$('store').open||($('mods').open||$('awards').open))return;
+function grab(){wake();if(phase!=='ready'||!remaining||$('pop').open||$('store').open||($('mods').open||$('awards').open))return;
 if(!enterRound())return;protectedGrab=guard();delivered=false;remaining--;phase='align';heavyMiss=false;failed=false;dir=0;lastPrize='';$('status').textContent='机械爪下降中…';tone(310);update()}
 function drop(){Body.setStatic(held,false);Body.setVelocity(held,{x:0,y:1});held=null;shut=0}
-function step(){if($('pop').open||$('store').open||($('mods').open||$('awards').open))return;t++;if(clockStep())return;Engine.update(eng,1000/60);
-if(phase!=='end')for(let b of [...stock])if(b.position.y>555&&b.position.x<155){stock.splice(stock.indexOf(b),1);Composite.remove(world,b);delivered=true;unlock(0);prize(b.item)}
-if(fleeing&&!$('pop').open&&(!inChute()||++fleeWait>240))return finish(true);
+function step(){if($('pop').open||$('store').open||($('mods').open||$('awards').open))return;t++;Engine.update(eng,1000/60);
+for(let b of [...stock])if(b.position.y>555&&b.position.x<155){stock.splice(stock.indexOf(b),1);Composite.remove(world,b);delivered=true;unlock(0);prize(b.item)}
 if(phase==='ready'){
 if(dir)dest=Math.min(862,Math.max(186,x+dir*(mode===2?2:3)));x+=Math.sign(dest-x)*Math.min(8,Math.abs(dest-x));let b=target();$('focus').textContent=b?'瞄准 · '+ranks[b.item]+' '+catalog[b.item][0]:'瞄准 · 空隙'}
-else if(shot)shotStep();else if(phase==='align'){x+=Math.sign(dest-x)*Math.min(9,Math.abs(dest-x));if(x===dest)phase='down'}else if(phase==='down'){y+=5+(boost?3:0)+(activePart(1)?4:0);let b=target();if(b&&y>=b.bounds.min.y-34){held=b;heavyMiss=Math.random()<risk(b.item);offset=b.position.x-x;if(mode===0&&remaining===4)offset=Math.sign(offset)*Math.max(0,Math.abs(offset)-4);angle=b.angle;Body.setStatic(b,true);phase='close';timer=0;tone(520)}else if(y>485){phase='close';timer=0}}
+else if(shot)shotStep();else if(phase==='align'){x+=Math.sign(dest-x)*Math.min(9,Math.abs(dest-x));if(x===dest)phase='down'}else if(phase==='down'){y+=5+(boost?3:0)+(activePart(1)?2:0);let b=target();if(b&&y>=b.bounds.min.y-34){held=b;heavyMiss=Math.random()<risk(b.item);offset=b.position.x-x;if(mode===0&&remaining===4)offset=Math.sign(offset)*Math.max(0,Math.abs(offset)-4);angle=b.angle;Body.setStatic(b,true);phase='close';timer=0;tone(520)}else if(y>485){phase='close';timer=0}}
 else if(phase==='close'){shut=Math.min(1,++timer/15);if(timer>=19){phase='lift';$('status').textContent=held?'抓住了！正在起吊…':'扑空了，换个角度。'}}
-else if(phase==='lift'){y=Math.max(120,y-(activePart(1)?7:4));if(y===120)phase='carry'}
-else if(phase==='carry'){x=Math.max(82,x-(activePart(1)?14:8));if(held&&!protectedGrab&&(heavyMiss||Math.abs(offset)>held.w*limit*(held.item===13?.58:held.item===12?.72:1))&&x<dest-7){failed=true;Body.setPosition(held,{x:Math.max(212,held.position.x),y:held.position.y});drop();tone(142,.3);$('status').textContent=heavyMiss?'物资太重，钩爪没夹住。重载夹臂可以降低滑落率。':'偏了一点，滑落了。这爪抓力 '+Math.round(limit*200)+'%，越低越要对准中心。';phase='return'}
+else if(phase==='lift'){y=Math.max(120,y-(activePart(1)?5:4));if(y===120)phase='carry'}
+else if(phase==='carry'){x=Math.max(82,x-8);if(held&&!protectedGrab&&(heavyMiss||Math.abs(offset)>held.w*limit*(held.item===13?.58:held.item===12?.72:1))&&x<dest-7){failed=true;Body.setPosition(held,{x:Math.max(212,held.position.x),y:held.position.y});drop();tone(142,.3);$('status').textContent=heavyMiss?'物资太重，钩爪没夹住。重载夹臂可以降低滑落率。':'物资滑落了！下一爪试试再靠近中心。';phase='return'}
 if(x===82){if(held){if(protectedGrab)Body.setPosition(held,{x:82,y:held.position.y});drop()}phase='wait';timer=0}}
 else if(phase==='wait'){if(++timer>52)phase='return'}
-else if(phase==='return'){x+=Math.sign(dest-x)*Math.min(activePart(1)?19:11,Math.abs(dest-x));shut=0;if(x===dest){phase='ready';if(!failed)$('status').textContent=lastPrize||'这次没抓到，试试最上面的一件。';completeAttempt();update();if(!remaining&&!fleeing){if(loot.length)$('status').textContent='5 爪用完了，快点「撤离」把东西带走！';else finish(true)}}}
+else if(phase==='return'){x+=Math.sign(dest-x)*Math.min(11,Math.abs(dest-x));shut=0;if(x===dest){phase='ready';if(!failed)$('status').textContent=lastPrize||'这次没抓到，试试最上面的一件。';completeAttempt();update();if(!remaining)settle()}}
 if(phase!=='ready')$('focus').textContent=held?'抓取 · '+catalog[held.item][0]:'机械爪运行中';if(held&&phase!=='close'){Body.setPosition(held,{x:x+offset*.48+Math.sin(t*.13)*4,y:y+48});Body.setAngle(held,angle*.4+Math.sin(t*.13)*.09)}
 for(let p of burst){p[0]+=p[2];p[1]+=p[3];p[3]+=.32;p[5]--}burst=burst.filter(p=>p[5]>0)}
 function rect(c,x,y,w,h,r=0){g.fillStyle=c;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
@@ -571,9 +493,8 @@ function steer(e){if(phase!=='ready')return;let r=cv.getBoundingClientRect();des
 cv.onpointerdown=e=>{wake();cv.setPointerCapture(e.pointerId);steer(e)};cv.onpointermove=e=>{if(cv.hasPointerCapture(e.pointerId))steer(e)}
 for(let [id,n] of [['left',-1],['right',1]])$(id).onpointerdown=e=>{wake();dir=n;$(id).setPointerCapture(e.pointerId)};
 onpointerup=onpointercancel=onblur=()=>dir=0;
-onkeydown=e=>{if($('pop').open||$('store').open||($('mods').open||$('awards').open))return;if(['Space','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(e.code==='KeyG'&&!e.repeat)launch();if(e.code==='Space'&&!e.repeat)grab();if(e.code==='KeyQ'&&!e.repeat)settle();if(['KeyA','ArrowLeft'].includes(e.code))dir=-1;if(['KeyD','ArrowRight'].includes(e.code))dir=1};
+onkeydown=e=>{if($('pop').open||$('store').open||($('mods').open||$('awards').open))return;if(['Space','ArrowLeft','ArrowRight'].includes(e.code))e.preventDefault();if(e.code==='KeyG'&&!e.repeat)launch();if(e.code==='Space'&&!e.repeat)grab();if(['KeyA','ArrowLeft'].includes(e.code))dir=-1;if(['KeyD','ArrowRight'].includes(e.code))dir=1};
 onkeyup=()=>dir=0;$('grab').onclick=grab;$('bank').onclick=settle;$('sound').onclick=()=>{mute=!mute;wake();$('sound').textContent='音效 · '+(mute?'关':'开');tone(550)};
 const density=Math.min(2,Math.max(1,window.devicePixelRatio||1));cv.width=Math.round(900*density);cv.height=Math.round(580*density);g.setTransform(cv.width/900,0,0,cv.height/580,0,0);
-$('m1').textContent='机密 · '+tickets[1]/10000+'万';$('m2').textContent='绝密 · '+tickets[2]/10000+'万';$('aidText').textContent=aidSteps.map(v=>v/10000+' 万').join('、');
-fresh();let prev=0,acc=0;function frame(now){showClock();acc+=Math.min(80,now-prev);prev=now;while(acc>=1000/60){step();acc-=1000/60}draw();requestAnimationFrame(frame)}requestAnimationFrame(frame)
+fresh();let prev=0,acc=0;function frame(now){acc+=Math.min(80,now-prev);prev=now;while(acc>=1000/60){step();acc-=1000/60}draw();requestAnimationFrame(frame)}requestAnimationFrame(frame)
 </script></html>
