@@ -60,18 +60,21 @@ button:focus-visible{outline:2px solid #95efff;outline-offset:2px}
  #evac b{font-size:24px}#modes button{font-weight:700}
 }
 @media(max-width:620px){#modes{grid-template-columns:.65fr 1.15fr 1.24fr 1.08fr}#modes button{font-size:clamp(10px,2.88vw,12px)}#evac{gap:6px;padding:5px 7px}#evac b{font-size:19px}#rule{font-size:11px}}
+#legend{flex-wrap:wrap;align-items:center}#legend #guide{font-weight:600;font-size:12px;padding:5px 10px;line-height:1.4;border-radius:6px;white-space:nowrap}#guide[aria-pressed=true]{background:#183c3b;color:#93f6e2;border-color:#46958b}
+#help56.onGuard{color:#dbff83;border-left:3px solid #c2f966}#help56{font-size:13px;line-height:1.55}
+@media(max-width:620px){#legend{gap:6px 9px}#legend #guide{padding:4px 6px}}
 
 </style><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2060%2060%22%3E%3Cpath%20fill%3D%22%23d6fc52%22%20d%3D%22M11%2025A11%2011%200%201%201%2025%2013L35%2013A11%2011%200%201%201%2049%2025L54%2038%2035%2054H25L6%2038Z%22%2F%3E%3Cpath%20fill%3D%22%23101a20%22%20d%3D%22M10%2027L25%2029%2030%2033%2035%2029%2050%2027%2044%2039%2035%2039%2030%2036%2025%2039%2016%2039ZM25%2044H35L30%2049Z%22%2F%3E%3Cpath%20stroke%3D%22%23d6fc52%22%20stroke-width%3D%223%22%20d%3D%22M16%2032L23%2034M37%2034L44%2032%22%2F%3E%3C%2Fsvg%3E"><main><header><div class=row><div id=mark><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><path fill="#d6fc52" d="M11 25A11 11 0 1 1 25 13L35 13A11 11 0 1 1 49 25L54 38 35 54H25L6 38Z"/><path fill="#101a20" d="M10 27L25 29 30 33 35 29 50 27 44 39 35 39 30 36 25 39 16 39ZM25 44H35L30 49Z"/><path stroke="#d6fc52" stroke-width="3" d="M16 32L23 34M37 34L44 32"/></svg></div><h1>鼠鼠<em>抓红机</em></h1><small>DEPOT 07<br>LOOT ARCADE</small></div><div id=tools><b id=title56></b><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203H18V9A6%206%200%200%201%206%209ZM6%205H2Q2%2012%207%2012M18%205H22Q22%2012%2017%2012M12%2015V21M7%2021H17%22%2F%3E%3C%2Fsvg%3E)" id=ach>成就 0/7</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%207L12%203%2021%207V18L12%2022%203%2018ZM3%207L12%2011%2021%207M12%2011V22M7%205L16%209%22%2F%3E%3C%2Fsvg%3E)" id=vault>仓库 0/14</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2017V6L20%203V15M8%2017A3%203%200%201%201%202%2017A3%203%200%201%201%208%2017M20%2015A3%203%200%201%201%2014%2015A3%203%200%201%201%2020%2015%22%2F%3E%3C%2Fsvg%3E)" id=music>音乐 · 开</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%209H7L13%204V20L7%2015H3ZM16%209Q19%2012%2016%2015M19%206Q24%2012%2019%2018%22%2F%3E%3C%2Fsvg%3E)" id=sound>音效 · 开</button></div></header>
-<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密 · 68万</button><button id=m2>绝密 · 150万</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniCount></span></div><div id=evac><b data-clock></b><small id=rule></small><button id=bank aria-keyshortcuts="Q" disabled>撤离</button></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-label=向右><kbd>D</kbd>右移</button><button id=fire hidden>发射 G</button><button class=primary id=grab aria-keyshortcuts="Space">下爪</button></div><p id=status aria-live=polite>移动滑轨，按 空格下爪。抓到的物资自动送往左侧。</p></article>
+<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密 · 68万</button><button id=m2>绝密 · 150万</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniCount></span></div><div id=evac><b data-clock></b><small id=rule></small><button id=bank aria-keyshortcuts="Q" disabled>撤离</button></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><button id="guide" aria-pressed="true" title="显示或隐藏随爪口移动的参考线">瞄准线 · 开</button><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-label=向右><kbd>D</kbd>右移</button><button id=fire hidden>发射 G</button><button class=primary id=grab aria-keyshortcuts="Space">下爪</button></div><p id=status aria-live=polite>移动滑轨，按空格下爪，运输时物资可能滑落。</p></article>
 <aside><div id=wallet><div class=row><b>钱包余额</b><b id=fee></b></div><strong id=balance>0</strong><small id=walletnote></small></div><div class=row><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206H21M3%2018H21M8%203V9M16%2015V21M3%2012H21M12%209V15%22%2F%3E%3C%2Fsvg%3E)" id=tune></button></div><div class=row><b id=roundName>本局带出</b><small id=unitName>哈夫币</small></div><strong id=score>0</strong><div class=row><small id=netName>本局净收益</small><b id=net></b></div><div class=row><small id=bestName>最高带出</small><b id=best>0</b></div><hr><div class=row><b>剩余抓取</b><span id=count>5 / 5</span></div><div id=coins></div><div id=focus>正在装货…</div><div id=help56></div><div id=earned hidden></div><div id=hint></div><hr><div class=row><b>物资清单</b><small id=qty>00 ITEMS</small></div><div id=log>试试瞄准红色藏品。<br>背包和保险箱里还有惊喜。</div></aside></section>
 <footer><span>A / D 或 ← / → 移动　·　空格下爪　·　Q 撤离　·　支持触屏</span><span>原创练习作品 · 仅虚拟积分</span></footer></main>
-<dialog id=awards><b data-clock></b><div class=row><h2>成就手册</h2><button id=closeAwards>返回游戏</button></div><p id=achInfo></p><div id=achList></div><p>每项奖励自动发放一次。免费强化剂在改装台选用，开局后消耗。巅峰赛不计成就。</p><p>滑轨加速和刹车都会引起摆动。等爪口稳定再按空格，夹住后自动送到出口。</p></dialog><dialog id=mods><div class=row><h2>钩爪改装台</h2><button id=closeMods>完成</button></div>
+<dialog id=awards><b data-clock></b><div class=row><h2>成就手册</h2><button id=closeAwards>返回游戏</button></div><p id=achInfo></p><div id=achList></div><p>每项奖励自动发放一次。免费强化剂在改装台选用，开局后消耗。巅峰赛不计成就。</p><p>滑轨加速和刹车都会引起摆动。等爪口稳定再按空格，瞄准线只指示当前爪口下方的位置。运输途中物资可能滑落。白绿和容器不滑落，蓝紫 3%，金色 8%，一般红色 12%，非洲之心 15%，6 格和 9 格大红分别为 25% 和 35%。</p><p>普通与机密前五局依次获得 30%、20%、15%、10%、10% 保护。普通场余额不足 5 万、10 万、18 万时分别保护 25%、15%、10%，与新手保护取高。保护扩大爪口容错并按比例降低滑落风险。普通空一爪、机密连空两爪后，下次夹住必定送达，夹空保留保底。</p></dialog><dialog id=mods><div class=row><h2>钩爪改装台</h2><button id=closeMods>完成</button></div>
 <p id=credit></p>
-<div class=kit><div><b>钩爪强化剂 · 单局</b><p>下爪加速 60%，缩短摆动时间。开局扣费，换场取消，可叠加配件。</p></div><button id=boost></button></div>
+<div class=kit><div><b>钩爪强化剂 · 单局</b><p>下爪加速 60%，减摆，滑落率降低 10 个百分点。开局扣费，换场取消，可叠加配件。</p></div><button id=boost></button></div>
 <div class=kit><div><b>榴弹炮 · 单局 1 发</b><p>200 万哈夫币。按 G 炸开下方物资，不消耗抓取次数。首次下爪或发射时扣费，未使用不结转。</p></div><button id=launcher></button></div><h3>永久配件　/　单槽</h3>
-<div class=kit><div><b>防滑抓垫</b><p>加快摆动衰减，适合清理小件。</p></div><button id=part0></button></div>
+<div class=kit><div><b>防滑抓垫</b><p>加快摆动衰减，非重型物品滑落率降低 5.5 个百分点。</p></div><button id=part0></button></div>
 <div class=kit><div><b>高速绞盘</b><p>下爪加速 40%，起吊加速 25%。</p></div><button id=part1></button></div>
-<div class=kit><div><b>重载夹臂</b><p>爪口加宽 16 像素，方便夹取大件。</p></div><button id=part2></button></div>
+<div class=kit><div><b>重载夹臂</b><p>爪口加宽 16 像素。6 格、9 格大红滑落率降至 10%、20%。</p></div><button id=part2></button></div>
 <p>购入即扣款并装上，可免费换装。余额须预留门票和单局道具费用。巅峰赛统一使用标准爪。</p></dialog><dialog id=store><b data-clock></b><div class=row><h2>收藏仓库</h2><button id=back>返回游戏</button></div><p id=total></p><div id=meter><div></div></div><div id=shelves></div><p id=saveInfo></p></dialog><dialog id=pop><b data-clock></b><small id=tag></small><img hidden id=art alt=""><h2 id=nameplate></h2><p id=detail></p><button class=primary id=next>继续</button></dialog>
 <script>
 /*!
@@ -84,7 +87,7 @@ button:focus-visible{outline:2px solid #95efff;outline-offset:2px}
 const $=id=>document.getElementById(id),cv=$('game'),M=Matter,{Bodies,Body,Composite,Engine}=M,eng=Engine.create({positionIterations:10}),world=eng.world,pi=Math.PI,fmt=n=>n.toLocaleString('zh-CN'),lime='#e2ff63';
 eng.gravity.y=1.35;
 let g=cv.getContext('2d');const catalog=[
-['香喷喷的炒面',8000,'#68baff',58,45],['军事情报',13000,'#b08aff',49,62],['万足金条',320000,'#ff5366',68,37],['战术背包',0,'#77d7ac',67,72],['保险箱',0,'#ffcf63',72,63],['非洲之心',8880000,'#ff5366',64,57],['桂冠',120000,'#ffd06a',46,46],['电容',2000,'#77d7ac',34,52],['苹果',1000,'#ccd6dc',37,49],['加密手记',23000,'#b08aff',51,48],['功绩勋章',360000,'#ffd06a',54,56],['鎏金卡牌',1880000,'#ff5366',58,64],['装甲车电池',2680000,'#ff5366',82,56],['复苏呼吸机',4380000,'#ff5366',85,85],['海洋之泪',10000000,'#ff5366',44,44],['名贵机械表',380000,'#ff5366',44,44]];
+['香喷喷的炒面',8000,'#68baff',58,45],['军事情报',13000,'#b08aff',49,62],['万足金条',320000,'#ff5366',68,37],['战术背包',0,'#77d7ac',67,72],['保险箱',0,'#ffcf63',72,63],['非洲之心',8880000,'#ff5366',64,57],['桂冠',120000,'#ffd06a',46,46],['电容',2000,'#77d7ac',34,52],['苹果',1000,'#ccd6dc',37,49],['加密手记',23000,'#b08aff',51,48],['功绩勋章',60000,'#ffd06a',54,56],['鎏金卡牌',200000,'#ff5366',58,64],['装甲车电池',2680000,'#ff5366',82,56],['复苏呼吸机',4380000,'#ff5366',85,85],['海洋之泪',18880000,'#ff5366',44,44],['名贵机械表',380000,'#ff5366',44,44]];
 let stock=[],x=472,y=80,dest=x,phase='ready',held=null,angle=0,shut=0,timer=0,remaining=5,score=0,loot=[],best=0,mute=false,ac,dir=0,failed=false,burst=[],lastPrize='',t=0;
 try{best=+localStorage.claw07||0}catch{}
 function tone(n,d=.1){if(!ac||mute)return;let o=ac.createOscillator(),q=ac.createGain();o.type='sine';o.frequency.value=n;q.gain.value=.12;q.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(q).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
@@ -129,7 +132,63 @@ $('title56').textContent=progress.won.includes(6)?'鼠鼠毕业':'';
 }
 $('ach').onclick=()=>{dir=0;showAwards();$('awards').showModal()};
 $('closeAwards').onclick=()=>$('awards').close();
-function completeAttempt(){if(!delivered)$('status').textContent='这次抓空了，等爪口回摆再试。'}
+
+let slipAt=null,guideOn=true;
+try{guideOn=localStorage.getItem('claw.guide9')!=='off'}catch{}
+function syncGuide(){
+ $('guide').textContent='瞄准线 · '+(guideOn?'开':'关');
+ $('guide').setAttribute('aria-pressed',String(guideOn))
+}
+$('guide').onclick=()=>{guideOn=!guideOn;syncGuide();try{localStorage.setItem('claw.guide9',guideOn?'on':'off')}catch{}}
+syncGuide();
+function beginner(){return mode<2?([30,20,15,10,10][progress.runs]||0):0}
+function aid(){return mode===0?(cash<50000?25:cash<100000?15:cash<180000?10:0):0}
+function guard(){return mode<2&&progress.miss[mode]>=mode+1}
+function protection(){return Math.max(beginner(),aid())+(mode===1&&progress.miss[1]===1?30:0)}
+function slipChance(id){
+ if(guard())return 0;
+ let heavy=id===12||id===13;
+ let base=id===12?(activePart(2)?10:25):id===13?(activePart(2)?20:35):id===5?15:
+ ({'红色':12,'金色':8,'紫色':3,'蓝色':3}[ranks[id]]||0);
+ const reduction=(activePart(0)&&!heavy?5.5:0)+(mode!==3&&boost?10:0);
+ return Math.max(0,base-reduction)/100*(1-protection()/100)
+}
+function helpText(){
+ const ui=$('help56');ui.hidden=mode>=2;
+ if(ui.hidden)return;
+ ui.className=guard()?'onGuard':'';
+ ui.textContent=guard()?'保底生效 · 下次夹住必定送达，夹空仍保留':[
+ beginner()>=aid()&&beginner()?'新手保护 '+beginner()+'%':aid()?'低余额保护 '+aid()+'%':'',
+ mode===1&&progress.miss[1]===1?'空爪保护 +30%':'',
+ mode===0?'空一保一':'空二保一'].filter(Boolean).join(' · ')
+}
+function completeAttempt(){
+ if(mode<2){
+ progress.miss[mode]=delivered?0:Math.min(mode+1,progress.miss[mode]+1);
+ syncProgress();helpText()
+ }
+ if(!delivered&&!failed)$('status').textContent=guard()?'空爪保护生效，下一次夹住必定送达。':'这次抓空了，等爪口回摆再试。'
+}
+function drawGuide(){
+ if(!guideOn||!['ready','align','down'].includes(phase))return;
+ const {cx,cy}=pivot(),px=cx+Math.sin(swing)*80,py=cy+Math.cos(swing)*80;
+ let floor=544;
+ for(const b of stock){
+ if(px<b.bounds.min.x||px>b.bounds.max.x)continue;
+ const v=b.vertices;
+ for(let i=0;i<v.length;i++){
+ const p=v[i],q=v[(i+1)%v.length];
+ if((p.x>px)===(q.x>px))continue;
+ const hit=p.y+(px-p.x)*(q.y-p.y)/(q.x-p.x);
+ if(hit>=py&&hit<floor)floor=hit
+ }}
+ if(floor<=py)return;
+ g.save();const color=guard()?'#dfff68':'#8cf8ef';
+ g.setLineDash([6,6]);g.lineDashOffset=motion?-t*.35:0;
+ line('#091e29b0',4,px,py,px,floor);line(color,2,px,py,px,floor);
+ g.setLineDash([]);line(color,2,px-7,floor,px+7,floor);dot(color,px,floor,3);g.restore()
+}
+
 
 
 
@@ -175,7 +234,7 @@ $('grab').textContent=!paid&&short>0?'余额不足':!paid&&price?'购票下爪':
 if(!paid&&short>0)$('status').textContent='还差 '+fmt(short)+' 哈夫币，可先去普通场免费积累。';
 $('walletnote').textContent=practice?'仅计分 · 不折现 · 不入库':persistent?'下爪或发射时扣费 · 撤离后折现并收藏':'存档受限 · 余额仅当前页面有效';
 }
-const parts=[['防滑抓垫',5000000,'加快摆动衰减，适合清理小件。'],['高速绞盘',3000000,'下爪速度提高 40%，回收速度提高 25%。'],['重载夹臂',8000000,'爪口加宽 16 像素，方便夹取大件。']];
+const parts=[['防滑抓垫',5000000,'加快摆动衰减，非重型物品滑落率降低 5.5 个百分点。'],['高速绞盘',3000000,'下爪速度提高 40%，回收速度提高 25%。'],['重载夹臂',8000000,'爪口加宽 16 像素。6 格、9 格大红滑落率降至 10%、20%。']];
 let owned=[false,false,false],slot=-1,boost=false,peak=0,history5=[];
 try{
 let gear=JSON.parse(localStorage.getItem('claw.mods5'));
@@ -347,16 +406,16 @@ for(let i=0;i<125;i++)Engine.update(eng,1000/60)
 }
 }
 function spawn(id,X,Y){let [, , ,w,h]=catalog[id],b=Bodies.rectangle(X,Y,w,h,{chamfer:{radius:7},friction:.72,restitution:.09,angle:(random()-.5)*.38});Object.assign(b,{item:id,w,h});if((id===5&&mode<2)||(id===2&&mode===0)){Body.setAngle(b,0);Body.setStatic(b,true)}if(mode>=2&&precious(id))Body.setAngle(b,0);b.initialY=Y;stock.push(b);Composite.add(world,b)}
-function fresh(){pending=[];boxId=null;deadline=0;bonus=0;roundWins=[];couponUsed=delivered=false;launcher=spent=false;shot=null;boost=false;paid=false;settings();swing=omega=railV=0;for(let b of stock)Composite.remove(world,b);stock=[];loot=[];score=0;remaining=5;x=dest=472;y=80;phase='ready';held=null;shut=0;dir=0;burst=[];lastPrize='';
+function fresh(){slipAt=null;pending=[];boxId=null;deadline=0;bonus=0;roundWins=[];couponUsed=delivered=false;launcher=spent=false;shot=null;boost=false;paid=false;settings();swing=omega=railV=0;for(let b of stock)Composite.remove(world,b);stock=[];loot=[];score=0;remaining=5;x=dest=472;y=80;phase='ready';held=null;shut=0;dir=0;burst=[];lastPrize='';
 loadBay();
 
-$('status').textContent='左右移动滑轨，等爪口摆稳再下爪。夹住即带走，记得及时撤离。';update()}
+$('status').textContent='左右移动滑轨，等爪口摆稳再下爪。运输时可能滑落，记得及时撤离。';update()}
 const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 let glow=-200;
 function update(){
 $('miniMoney').textContent=mode===3?'得分 '+fmt(score):'余额 '+fmt(cash);
 $('miniCount').textContent='剩余 '+remaining+' / 5 爪';
-showAwards();$('help56').hidden=true;summary();money();
+showAwards();helpText();summary();money();
 for(let i=0;i<4;i++){let el=$('m'+i);el.disabled=paid||phase!=='ready'||remaining!==5;el.className=mode===i?'chosen':''}$('score').textContent=fmt(score);$('best').textContent=fmt(mode===3?peak:best);$('count').textContent=remaining+' / 5';$('coins').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i<remaining?'on':'')+'"></i>').join('');$('qty').textContent='0'+loot.length+' ITEMS';$('log').innerHTML=loot.length?loot.map(([n,v,c])=>'<div class=row><b style="color:'+c+'">'+n+'</b><span>'+fmt(v)+'</span></div>').join(''):'夹住物资后，及时撤离。<br>背包和保险箱里还有惊喜。';$('bank').disabled=!paid||phase!=='ready';$('bank').textContent=mode===3?'撤离计分':'撤离';paintTime()}
 function modal(tag,title,desc,btn,cb){clearArt();$('tag').textContent=tag;$('nameplate').textContent=title;$('detail').innerHTML=desc;$('next').textContent=btn;$('next').onclick=()=>{$('pop').close();cb()};$('pop').showModal()}
 $('pop').oncancel=e=>e.preventDefault();
@@ -434,11 +493,11 @@ boxId=null;glow=t;loot.unshift([n,v,c]);if(motion)for(let id of ['score','balanc
 for(let j=0;j<50;j++)burst.push([83,438,Math.random()*8-4,-Math.random()*12,c,65]);
 if(red){setTimeout(()=>tone(1250,.22),115);setTimeout(()=>tone(1750,.35),235)}
 if(box||red||isNew){
-modal((red?'出大红了！':ranks[id]+'物资')+(isNew?'　/　新发现':''),n,'<strong style="color:'+c+'">+'+fmt(v)+'</strong><br>'+(mode===3?'练习积分 · 不入库':'撤离后入库')+'<br><small>按 Q 立即撤离</small>',remaining?'继续抓取':'立即撤离',()=>{if(!remaining){completeAttempt();phase='ready';settle()}});art(id,red?'crimson':'found')}
+modal((red?'出大红了！':ranks[id]+'物资')+(isNew?'　/　新发现':''),n,'<strong style="color:'+c+'">+'+fmt(v)+'</strong><br>'+(mode===3?'练习积分 · 不入库':'撤离后入库')+'<br><small>按 Q 立即撤离</small>',remaining?'继续抓取':'立即撤离',()=>{if(!remaining){phase='ready';settle()}});art(id,red?'crimson':'found')}
 }
 
 let gripStart=null,gripFrame=0,swing=0,omega=0,railV=0;
-const reach=()=>activePart(2)?8:0;
+const reach=()=>(activePart(2)?8:0)+protection()/10;
 function pivot(){
  const L=y-28;
  return {cx:x+Math.sin(swing)*L,cy:28+Math.cos(swing)*L}
@@ -482,23 +541,31 @@ function contact(){
 
 
 function grab(){wake();if(phase!=='ready'||!remaining||$('pop').open||$('store').open||($('mods').open||$('awards').open))return;
-if(!enterRound())return;delivered=false;remaining--;phase='align';failed=false;dir=0;lastPrize='';$('status').textContent='机械爪下降中…';tone(310);update();checkpoint()}
+if(!enterRound())return;slipAt=null;delivered=false;remaining--;phase='align';failed=false;dir=0;lastPrize='';$('status').textContent='机械爪下降中…';tone(310);update();checkpoint()}
 function drop(){Body.setStatic(held,false);Body.setVelocity(held,{x:0,y:1});held=null;shut=0}
 function step(){if(phase==='end'||tickClock()||$('pop').open||$('store').open||($('mods').open||$('awards').open))return;const oldX=x,oldY=y;t++;Engine.update(eng,1000/60);
-for(let b of [...stock])if(b.position.y>555&&b.position.x<155){stock.splice(stock.indexOf(b),1);Composite.remove(world,b);delivered=true;pending.push(0);phase="return";y=80;shut=0;held=null;prize(b.item);update();break}
+for(let b of [...stock])if(b.position.y>555&&b.position.x<155){stock.splice(stock.indexOf(b),1);Composite.remove(world,b);delivered=true;completeAttempt();pending.push(0);phase="return";y=80;shut=0;held=null;prize(b.item);update();break}
 if(phase==='ready'){
 if(dir)dest=Math.min(862,Math.max(186,x+dir*(mode===2?2.8:3.6)));x+=Math.sign(dest-x)*Math.min(8,Math.abs(dest-x));const state=Math.abs(swing)>.045||Math.abs(omega)>.008||railV!==0?'吊爪摆动中':'吊爪稳定 · 可以下爪';if($('focus').textContent!==state)$('focus').textContent=state}
 else if(shot)shotStep();else if(phase==='align'){x+=Math.sign(dest-x)*Math.min(9,Math.abs(dest-x));if(x===dest)phase='down'}
  else if(phase==='down')y=Math.min(482,y+5+(boost?3:0)+(activePart(1)?2:0));
 else if(phase==='close'){shut=Math.min(1,++timer/13);if(timer>=13){
  held=contact();
- if(held){gripStart={...held.position};gripFrame=0;angle=held.angle;Body.setStatic(held,true);tone(680,.09)}
+ if(held){slipAt=Math.random()<slipChance(held.item)?x-Math.max(0,x-240)*(.22+.48*Math.random()):null;gripStart={...held.position};gripFrame=0;angle=held.angle;Body.setStatic(held,true);tone(680,.09)}
  phase='lift';$('status').textContent=held?'夹住了 · '+catalog[held.item][0]:'抓空了，等待回收。'}}
 else if(phase==='lift'){y=Math.max(80,y-(activePart(1)?5:4));if(y===80)phase='carry'}
 else if(phase==='carry'){x=Math.max(82,x-8);
-if(x===82){if(held){Body.setPosition(held,{x:82,y:135});drop()}phase='wait';timer=0}}
+ if(held&&slipAt!==null&&x<=slipAt){
+ const name=catalog[held.item][0];
+ Body.setPosition(held,{x:Math.max(235,Math.min(815,held.position.x)),y:Math.max(149,held.position.y)});
+ Body.setAngularVelocity(held,.04);drop();failed=true;slipAt=null;
+ phase='return';tone(145,.24);completeAttempt();checkpoint();
+ $('status').textContent=name+' 滑回了物资池。'+(guard()?'保底生效，下次夹住必定送达。':'')
+ }
+
+if(!failed&&x===82){if(held){Body.setPosition(held,{x:82,y:135});drop()}phase='wait';timer=0}}
 else if(phase==='wait'){if(++timer>52)phase='return'}
-else if(phase==='return'){x+=Math.sign(dest-x)*Math.min(11,Math.abs(dest-x));shut=0;if(x===dest){phase='ready';if(!failed)$('status').textContent=lastPrize||'这次没抓到，试试最上面的一件。';completeAttempt();update();checkpoint();if(!remaining)$('status').textContent='抓取已用完，请立即撤离！'}}
+else if(phase==='return'){x+=Math.sign(dest-x)*Math.min(11,Math.abs(dest-x));shut=0;if(x===dest){phase='ready';if(!failed)$('status').textContent=lastPrize||'这次没抓到，试试最上面的一件。';if(!delivered&&!failed)completeAttempt();update();checkpoint();if(!remaining)$('status').textContent='抓取已用完，请立即撤离！'}}
 swingStep(x-oldX,y-oldY);
  if(phase==='down'&&(contact()||y>=482)){phase='close';timer=0;tone(460,.07)}
  if(phase!=='ready')$('focus').textContent=held?'抓取 · '+catalog[held.item][0]:'机械爪运行中';
@@ -561,7 +628,7 @@ rect('#112c2d',20,442,127,138,6);rect(lime,20,439,125,7,3);label('出口',82,487
 g.save();g.shadowBlur=16;g.shadowColor=lime;rect(lime,22,440,122,4,2);g.restore();
 for(let i=0;i<3;i++){let py=350+i*23+Math.sin(clock*.09)*5;line(i===Math.floor(clock/10)%3?lime:'#639c86',5,65,py,82,py+10,99,py)}
 if(motion&&t-glow<38){g.save();g.globalAlpha=(1-(t-glow)/38)*.6;rect(lime,20,420,125,160);g.restore()}
-for(let b of stock)if(b!==held)item(b);if(held)item(held)
+for(let b of stock)if(b!==held)item(b);if(held)item(held);drawGuide()
 const {cx,cy}=pivot();
  line(ink,11,x,28,cx,cy);line('#8caab2',5,x,28,cx,cy);line('#deffff',1,x-1,28,cx-1,cy);
  rect('#43575e',x-42,8,84,35,8);rect(lime,x-25,15,50,17,4);for(let j=-1;j<=1;j++)rect(ink,x+j*11-2,18,5,11)
