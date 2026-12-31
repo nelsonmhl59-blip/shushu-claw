@@ -114,8 +114,18 @@ main{max-width:1230px}
 @media(min-width:961px){main{max-width:min(1230px,calc(136vh - 20px))}#game{max-height:none}}
 @media(max-width:960px){section{grid-template-columns:minmax(0,1fr)}main{max-width:780px}}
 @media(max-width:620px){header{display:grid;grid-template-columns:minmax(0,1fr)}header>.row{justify-content:flex-start}#tools{display:grid;grid-template-columns:1.2fr 1.35fr 1fr 1fr .8fr;width:100%;min-width:0}#tools button{min-width:0;white-space:nowrap}#machine{max-width:none}#legend{column-gap:6px}#legend span{font-size:10px}#legend span:before{font-size:7px}}
+
+@media(min-width:761px),(pointer:fine){
+#grab:not(.empty)::after,#evac #bank::after,#fire::after{
+ display:inline-block;position:static;inset:auto;background:#0001;animation:none;transform:none;
+ border:1px solid currentColor;padding:2px 6px;border-radius:5px;margin-left:8px;vertical-align:middle;
+ font:700 12px/1.3 "Segoe UI","Microsoft YaHei",sans-serif;opacity:.84;width:auto;height:auto
+}
+#grab:not(.empty)::after{content:"空格"}#evac #bank::after{content:"Q"}#fire::after{content:"G"}
+}
+@media(max-width:620px){#grab:not(.empty)::after,#evac #bank::after,#fire::after{margin-left:3px;padding:1px 3px;font-size:10px}}
 </style><main id="deck"><header><div class=row><div id=mark><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60"><path fill="#d6fc52" d="M11 25A11 11 0 1 1 25 13L35 13A11 11 0 1 1 49 25L54 38 35 54H25L6 38Z"/><path fill="#101a20" d="M10 27L25 29 30 33 35 29 50 27 44 39 35 39 30 36 25 39 16 39ZM25 44H35L30 49Z"/><path stroke="#d6fc52" stroke-width="3" d="M16 32L23 34M37 34L44 32"/></svg></div><h1>鼠鼠<em>抓红机</em></h1><small>DEPOT 07<br>LOOT ARCADE</small></div><div id=tools><b id=title56></b><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203H18V9A6%206%200%200%201%206%209ZM6%205H2Q2%2012%207%2012M18%205H22Q22%2012%2017%2012M12%2015V21M7%2021H17%22%2F%3E%3C%2Fsvg%3E)" id=ach>成就 0/9</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%207L12%203%2021%207V18L12%2022%203%2018ZM3%207L12%2011%2021%207M12%2011V22M7%205L16%209%22%2F%3E%3C%2Fsvg%3E)" id=vault>仓库 0/14</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2017V6L20%203V15M8%2017A3%203%200%201%201%202%2017A3%203%200%201%201%208%2017M20%2015A3%203%200%201%201%2014%2015A3%203%200%201%201%2020%2015%22%2F%3E%3C%2Fsvg%3E)" id=music>音乐 · 开</button><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%209H7L13%204V20L7%2015H3ZM16%209Q19%2012%2016%2015M19%206Q24%2012%2019%2018%22%2F%3E%3C%2Fsvg%3E)" id=sound>音效 · 开</button><button id=settings>设置</button></div></header>
-<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密 · 68万</button><button id=m2>绝密 · 150万</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniTitle></span><span id=miniCount aria-live="polite"></span></div><div id=evac><b id=time data-clock></b><small id=rule></small><button id=bank aria-keyshortcuts="Q" disabled>撤离</button></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><button id=zoom>全景</button><button id="guide" aria-pressed="true" title="显示或隐藏随爪口移动的参考线">瞄准线 · 开</button><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-label=向右><kbd>D</kbd>右移</button><button id=fire hidden>发射 G</button><button class=primary id=grab aria-keyshortcuts="Space">下爪</button></div><p id=status aria-live=polite>移动滑轨，按空格下爪，运输时物资可能滑落。</p></article>
+<section><article><div id=modes><button id=m0>普通</button><button id=m1>机密 · 68万</button><button id=m2>绝密 · 150万</button><button id=m3>纵横巅峰赛</button><b id=level></b></div><div id=mobile><span id=miniMoney></span><span id=miniTitle></span><span id=miniCount aria-live="polite"></span></div><div id=evac><b id=time data-clock></b><small id=rule></small><button id=bank aria-keyshortcuts="Q" disabled>撤离</button></div><div id=machine><canvas width=900 height=580 id=game aria-label="抓取物资，左侧为出货口"></canvas><div id=notice role=status></div></div><div id=legend><button id=zoom>全景</button><button id="guide" aria-pressed="true" title="显示或隐藏随爪口移动的参考线">瞄准线 · 开</button><span style="color:#ccd6dc">白色</span><span style="color:#77d7ac">绿色</span><span style="color:#68baff">蓝色</span><span style="color:#b08aff">紫色</span><span style="color:#ffd06a">金色</span><span style="color:#ff6871">红色</span></div><div class=controls><button id=left aria-keyshortcuts="A ArrowLeft" aria-label=向左><kbd>A</kbd>左移</button><button id=right aria-keyshortcuts="D ArrowRight" aria-label=向右><kbd>D</kbd>右移</button><button id=fire aria-keyshortcuts="G" hidden>发射 G</button><button class=primary id=grab aria-keyshortcuts="Space">下爪</button></div><p id=status aria-live=polite>移动滑轨，按空格下爪，运输时物资可能滑落。</p></article>
 <aside><div id=wallet><div class=row><b>钱包余额</b><b id=fee></b></div><strong id=balance>0</strong><small id=walletnote></small></div><div class=row><button style="--icon:url(data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206H21M3%2018H21M8%203V9M16%2015V21M3%2012H21M12%209V15%22%2F%3E%3C%2Fsvg%3E)" id=tune></button></div><div class=row><b id=roundName>本局带出</b><small id=unitName>哈夫币</small></div><strong id=score>0</strong><div class=row><small id=netName>本局净收益</small><b id=net></b></div><div class=row><small id=bestName>最高带出</small><b id=best>0</b></div><hr><div class=row><b>剩余抓取</b><span id=count>5 / 5</span></div><div id=coins><i></i><i></i><i></i><i></i><i></i></div><div id=focus>正在装货…</div><div id=help56></div><div id=earned hidden></div><div id=hint></div><hr><div class=row><button id=bag>物资清单 ›</button><small id=qty>00 ITEMS</small></div><div id=log>试试瞄准红色藏品。<br>背包和保险箱里还有惊喜。</div></aside></section>
 <footer><span>A / D 或 ← / → 移动　·　空格下爪　·　Q 撤离　·　支持触屏</span><span>原创练习作品 · 仅虚拟积分</span></footer></main><i id="inset"></i><canvas id="play"></canvas><script>/*!
 The MIT License (MIT)
@@ -714,6 +724,12 @@ function unpack(id) {
   checkpoint();
   sheet = { type: 'box', id };
 }
+const searchMs=760,trainingSearchMs=780;
+function scanBar(start,duration,y,color){
+ const p=Math.max(0,Math.min(1,(Date.now()-start)/duration));
+ rect('#060f14',43,y,304,8,4);
+ if(p>0)rect(color,43,y,Math.max(2,304*p),8,Math.min(4,152*p));
+}
 function search() {
   if (!sheet || sheet.type !== 'box' || sheet.since) return;
   const current = sheet;
@@ -725,7 +741,7 @@ function search() {
     if (!safe) pending.push(2);
     sheet = null;
     prize(rollBox(safe), true);
-  }, 760);
+  }, searchMs);
 }
 function reward(id, isNew) {
   sheet = { type: 'reward', id, isNew };
@@ -812,7 +828,7 @@ function loadBay() {
       stock = [];
       continue;
     }
-    if (mode < 2 || stock.filter((b) => precious(b.item)).every(covered) || attempt === 3) return;
+    if (mode < 2 || stock.filter((b) => b.item !== 5 && precious(b.item)).every(covered) || attempt === 3) return;
     for (let b of stock) Composite.remove(world, b);
     stock = [];
   }
@@ -845,13 +861,15 @@ function fillBay(fallback) {
     );
     const pos = candidates[Math.floor(random() * candidates.length)];
     bottom[pos] = bigChoice;
-    const cols = mix([1, 2, 3, 4, 5, 6, 7]);
-    let p = cols[0],
-      q = cols.find((j) => Math.abs(j - p) > 1);
-    for (let [from, col] of [
-      [lane, p],
-      [pos, q],
-    ]) {
+    // Only the large prize moves to the middle. The heart keeps its floor slot.
+    const p=lane,q=mix([1,2,3,4,5,6,7]).find(j=>Math.abs(j-p)>1);
+    for (const [from,col] of [[pos,q]]) {
+
+
+
+
+
+
       let idx = col + (random() < 0.5 ? 0 : 9);
       [bottom[from], middle[idx]] = [middle[idx], bottom[from]];
       for (let row of [middle, top]) {
@@ -880,7 +898,7 @@ function fillBay(fallback) {
     spawn(
       id,
       213 + (i % 9) * 77,
-      mode < 2 && id === 5 ? 515.5 : basic && id === 2 ? 525 : 495 - Math.floor(i / 9) * 87
+      id === 5 ? 515.5 : basic && id === 2 ? 525 : 495 - Math.floor(i / 9) * 87
     )
   );
   if (fallback) {
@@ -921,7 +939,7 @@ function spawn(id, X, Y) {
       angle: (random() - 0.5) * 0.38,
     });
   Object.assign(b, { item: id, w, h });
-  if ((id === 5 && mode < 2) || (id === 2 && mode === 0)) {
+  if (id === 5 || (id === 2 && mode === 0)) {
     Body.setAngle(b, 0);
     Body.setStatic(b, true);
   }
@@ -1824,7 +1842,7 @@ function button(title, X, Y, w, h, fn, style = '', size = 14) {
     line(fn ? white : muted, 3, px - 4 * sign, py - 9, px + 5 * sign, py, px - 4 * sign, py + 9);
   } else
     center(
-      title,
+      title+((window.innerWidth>=761&&fn&&({'下爪':'空格','撤离':'Q','立即撤离':'Q','开始搜索':'空格','解锁保险箱':'空格','打开保险箱':'空格','返回':'Esc'})[title])?'   '+({'下爪':'空格','撤离':'Q','立即撤离':'Q','开始搜索':'空格','解锁保险箱':'空格','打开保险箱':'空格','返回':'Esc'})[title]:''),
       X + w / 2,
       Y + h / 2 + (down ? 2 : 0),
       size,
@@ -1920,16 +1938,26 @@ function pageControls(y, pages) {
   button('下一页', 259, y, 105, 42, j < pages - 1 ? () => sheet.page++ : null);
 }
 let swipe = null;
-function turnVault(m, d) {
-  const detail = m.index != null;
-  const n = detail ? collection.length : Math.ceil(collection.length / 4);
-  const i = Math.max(0, Math.min(n - 1, (detail ? m.index : m.page) + d));
-  if (detail) m.index = i;
-  m.page = detail ? Math.floor(i / 4) : i;
+const shelfHeight=236;
+function vaultLimit(){return Math.max(0,Math.ceil(collection.length/2)*(shelfHeight+10)-10-(height-150))}
+function scrollVault(m,delta){m.scroll=Math.max(0,Math.min(vaultLimit(),(m.scroll||0)+delta))}
+function turnVault(m,d){
+ if(m.index==null){scrollVault(m,d*120);return}
+ m.index=Math.max(0,Math.min(collection.length-1,m.index+d))
 }
+play.addEventListener('wheel',e=>{
+ if(!sheet||sheet.type!=='store'||sheet.index!=null)return;
+ e.preventDefault();sheet.speed=0;scrollVault(sheet,e.deltaY*(e.deltaMode===1?18:e.deltaMode===2?height:1/scale));
+},{passive:false});
+
+
+
+
+
+
 function drawVault(m) {
   const detail = m.index != null,
-    pages = Math.ceil(collection.length / 4),
+
     count = collection.filter((i) => inv[i]).length;
   text(detail ? '藏品详情' : '收藏仓库', 14, 28, 23, white, 'left', true);
   if (deadline) right(clockText(), 276, 28, 17, remain() <= 10 ? red : teal, true);
@@ -1956,14 +1984,22 @@ function drawVault(m) {
   );
   rect(panel, 14, 91, 362, 3, 1);
   if (count) rect(teal, 14, 91, (362 * count) / collection.length, 3, 1);
-  const h = (height - 206) / 2;
-  const first = detail ? m.index : m.page * 4;
-  collection.slice(first, first + (detail ? 1 : 4)).forEach((id, k) => {
+  const h=detail?(height-206)/2:shelfHeight;
+  const first=detail?m.index:0;
+  if(!detail){
+    const now=performance.now(),dt=Math.min(40,now-(m.frameAt||now));m.frameAt=now;
+    if(!swipe&&Math.abs(m.speed||0)>.02){scrollVault(m,m.speed*dt);m.speed*=Math.exp(-dt/160)}
+    scrollVault(m,0);
+    g.save();g.beginPath();g.rect(0,108,390,height-150);g.clip();
+  }
+  collection.slice(first, detail?first+1:collection.length).forEach((id,k)=>{
+
+
     const X = detail ? 12 : 12 + (k % 2) * 188,
-      Y = 108 + Math.floor(k / 2) * (h + 10),
+      Y = 108 + Math.floor(k / 2) * (h + 10) - (detail?0:m.scroll),
       w = detail ? 366 : 178,
       H = detail ? h * 2 + 10 : h;
-    const [name, v, c] = catalog[id],
+if(!detail&&(Y+H<=108||Y>=height-42))return;    const [name, v, c] = catalog[id],
       cx = X + w / 2;
     rect(panel, X, Y, w, H, 13);
     const grad = g.createLinearGradient(0, Y, 0, Y + H);
@@ -1994,12 +2030,19 @@ function drawVault(m) {
     );
     if (!detail)
       hit(name, X, Y, w, H, () => {
-        m.index = first + k;
+m.speed=0;        m.index = first + k;
       });
   });
-  center(detail ? '左右滑动切换藏品' : '点开看大图   ·   左右滑动翻页', 195, height - 71, 12, muted);
-  if (!detail) pageControls(height - 54, pages);
-  else {
+  if(!detail){
+    g.restore();
+    const track=height-150,limit=vaultLimit(),thumb=track*track/(track+limit);
+    rect('#29404b',383,108,4,track,2);
+    rect(teal,383,108+(track-thumb)*m.scroll/Math.max(1,limit),4,thumb,2);
+    center('上下滑动或滚轮浏览   ·   点击藏品看大图',195,height-21,12,muted);
+  }else{
+    center('左右滑动切换藏品',195,height-71,12,muted);
+
+
     button('上一件', 26, height - 54, 105, 42, m.index ? () => turnVault(m, -1) : null);
     center(m.index + 1 + ' / ' + collection.length, 195, height - 33, 14, muted);
     button(
@@ -2238,9 +2281,9 @@ function dialog() {
       14,
       m.redTip ? gold : !remaining ? red : muted
     );
-    if (box)
+if(box&&m.since)scanBar(m.since,searchMs,base+320,id===3?teal:gold);    if (box)
       button(
-        m.since ? '搜索中…' : id === 3 ? '开始搜索' : '解锁保险箱',
+        m.since ? '搜索中  '+Math.min(100,Math.floor((Date.now()-m.since)*100/searchMs))+'%' : id === 3 ? '开始搜索' : '解锁保险箱',
         39,
         base + 393,
         312,
@@ -2405,7 +2448,7 @@ function drawMain(){
  el('evac').classList.toggle('danger',!!urgent);el('bank').classList.toggle('leaveNow',full);
  put('bank',ranked?'撤离计分':'撤离');el('bank').disabled=!paid||!can;
  for(const k of ['left','right','grab','fire'])el(k).disabled=!available;
- el('fire').hidden=!launcher||ranked;el('fire').disabled=!available||spent;put('fire',spent?'已发射':'发射 G');
+ el('fire').hidden=!launcher||ranked;el('fire').disabled=!available||spent;put('fire',spent?'已发射':'发射');
  el('grab').disabled=!available||(!paid&&cost()>cash);
  put('grab',full?'次数已用完':!paid&&cost()>cash?'余额不足':!paid&&cost()?'购票下爪':'下爪');
  for(const k of ['grab','status'])el(k).classList.toggle('empty',full);
@@ -2487,8 +2530,8 @@ if(!training&&!sheet&&(wide?(X>=-916&&X<=-16&&Y>=18&&Y<=598):(Y>=stageTop&&Y<=st
     aim(X);
     return;
   }
-  if (sheet && sheet.type === 'store' && Y >= 105 && Y < height - 60) {
-    swipe = {
+  if (sheet && sheet.type === 'store' && Y >= 108 && Y < height - (sheet.index==null?42:60)) {
+sheet.speed=0;    swipe = {lastY:Y,lastTime:performance.now(),moved:false,
       X,
       Y,
       m: sheet,
@@ -2511,7 +2554,15 @@ if(!training&&!sheet&&(wide?(X>=-916&&X<=-16&&Y>=18&&Y<=598):(Y>=stageTop&&Y<=st
 });
 tt.onTouchMove((e) => {
   const p = point(e);
-  if (training) {
+  if(p&&swipe&&sheet===swipe.m&&sheet.index==null){
+    const now=performance.now(),dy=swipe.lastY-p[1];
+    if(Math.abs(p[1]-swipe.Y)>5)swipe.moved=true;
+    if(swipe.moved){
+      scrollVault(sheet,dy);sheet.speed=Math.max(-2,Math.min(2,dy/Math.max(8,now-swipe.lastTime)));
+      swipe.lastTime=now;swipe.lastY=p[1];
+    }
+    return;
+  }  if (training) {
     if (drag && p) tutorialTarget(p[0]);
     return;
   }
@@ -2523,7 +2574,8 @@ tt.onTouchEnd((e) => {
     if (p) {
       const dx = p[0] - swipe.X,
         dy = p[1] - swipe.Y;
-      if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) turnVault(sheet, dx > 0 ? -1 : 1);
+      if(sheet.index==null&&swipe.moved){if(performance.now()-swipe.lastTime>70)sheet.speed=0}
+      else if(sheet.index!=null&&Math.abs(dx)>36&&Math.abs(dx)>Math.abs(dy))turnVault(sheet,dx>0?-1:1);
       else if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && swipe.target) swipe.target.fn();
       targets = [];
     }
@@ -2693,7 +2745,7 @@ function trainTick() {
       buzz();
     }
   } else if (u.stage === 'carry' && dt > 2020) trainStage('safe');
-  else if (u.stage === 'opening' && dt > 780) {
+  else if (u.stage === 'opening' && dt > trainingSearchMs) {
     trainStage('medal');
     buzz();
     tone(940);
@@ -2854,7 +2906,7 @@ function drawTraining() {
       14,
       muted
     );
-    if (s === 'medal') button('去撤离', 43, cy + 107, 304, 52, () => trainStage('extract'), 'main', 17);
+if(s==='opening')scanBar(u.since,trainingSearchMs,cy+95,gold);    if (s === 'medal') button('去撤离', 43, cy + 107, 304, 52, () => trainStage('extract'), 'main', 17);
     else
       button(
         s === 'opening' ? '搜索中…' : '打开保险箱',
@@ -2897,12 +2949,12 @@ if(target){target.fn();targets=[];render()}
 document.addEventListener('keydown',e=>{
 if(e.ctrlKey||e.altKey||e.metaKey||e.isComposing||paused||tickClock())return;
 const k=e.code;
-if(!['Space','KeyQ','KeyG','KeyA','KeyD','ArrowLeft','ArrowRight','Escape'].includes(k))return;
+if(sheet&&sheet.type==='store'&&sheet.index==null&&['ArrowUp','ArrowDown','PageUp','PageDown'].includes(k)){e.preventDefault();sheet.speed=0;scrollVault(sheet,(k.endsWith('Up')?-1:1)*(k.startsWith('Page')?height-160:75));return}if(!['Space','KeyQ','KeyG','KeyA','KeyD','ArrowLeft','ArrowRight','Escape'].includes(k))return;
 e.preventDefault();if(e.repeat)return;
 wake();
 if(k==='Escape'){activate('返回');return}
 if(sheet){
-if(k==='KeyQ'&&sheet.type==='reward')activate('立即撤离');
+if(k==='Space'&&sheet.type==='box')activate('开始搜索','解锁保险箱');if(k==='KeyQ'&&sheet.type==='reward')activate('立即撤离');
 if(sheet&&sheet.type==='store'&&k.startsWith('Arrow'))turnVault(sheet,k==='ArrowLeft'?-1:1);
 return;
 }
